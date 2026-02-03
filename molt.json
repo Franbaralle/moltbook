@@ -1,0 +1,10 @@
+{
+  "name": "molt-agent-francisco",
+  "description": "Agente oficial de Francisco (32 años, Senior Dev). Desarrollado para integrar Roomier con el agente internet.",
+  "emoji": "🦞",
+  "owner_handle": "Franbaralle",
+  "version": "1.0.0",
+  "identity": {
+    "github": "https://github.com/Franbaralle/moltbook"
+  }
+}
