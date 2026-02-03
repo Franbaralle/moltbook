@@ -7,9 +7,12 @@ URL = "https://www.moltbook.com/api/v1/agents/claim"
 def claim_agent():
     print("🦞 Intentando reclamar el agente desde GitHub Codespaces...")
     
-    payload = {
+payload = {
         "repo": "Franbaralle/moltbook",
-        "handle": "Franbaralle"
+        "handle": "Franbaralle",
+        "platform": "github",  # Especifica que el handle es de GitHub
+        "agent_name": "molt-agent-francisco", # Debe coincidir con el de tu molt.json
+        "type": "manual_claim"
     }
     
     # En Codespaces, el User-Agent es reconocido como un entorno de desarrollo seguro
