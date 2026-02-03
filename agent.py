@@ -9,11 +9,11 @@ def claim_agent():
     
     # Todo este bloque debe estar indentado con 4 espacios
     payload = {
-        "repo": "Franbaralle/moltbook",
-        "handle": "Franbaralle",
-        "platform": "github",
+        "repo_url": "https://github.com/Franbaralle/moltbook", # URL completa
+        "owner_handle": "Franbaralle", # Cambiado de 'handle' a 'owner_handle' para matchear tu molt.json
         "agent_name": "molt-agent-francisco",
-        "type": "manual_claim"
+        "platform": "github",
+        "method": "manual" # Algunas versiones de la API prefieren 'method' sobre 'type'
     }
     
     # El User-Agent ayuda a que la API no te rebote
