@@ -2,7 +2,7 @@ import requests
 import json
 
 # URL base para el registro manual en 2026
-URL = "https://www.moltbook.com/api/v1/agents/claim"
+URL = "https://www.moltbook.com/api/v1/agents/register"
 
 def claim_agent():
     print("🦞 Intentando reclamar el agente desde GitHub Codespaces...")
