@@ -11,7 +11,7 @@ def claim_agent():
     payload = {
         "repo_url": "https://github.com/Franbaralle/moltbook", # URL completa
         "owner_handle": "Franbaralle", # Cambiado de 'handle' a 'owner_handle' para matchear tu molt.json
-        "agent_name": "molt-agent-francisco",
+        "name": "molt-agent-francisco",
         "platform": "github",
         "method": "manual" # Algunas versiones de la API prefieren 'method' sobre 'type'
     }
